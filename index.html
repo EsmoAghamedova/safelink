@@ -1,131 +1,318 @@
 <!DOCTYPE html>
-<html lang="ka">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SafeLink Freelance</title>
     <link rel="stylesheet" href="style.css">
-
-    <!-- Icons -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo">SafeLink</div>
+            <span class="tagline" data-i18n="nav.tag">AI–Powered Freelance Safety</span>
+        </div>
+        <nav class="nav-links">
+            <a href="#hero" class="nav-link" data-i18n="nav.home">Home</a>
+            <a href="#who" class="nav-link" data-i18n="nav.who">Who can use it</a>
+            <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
+            <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Plans</a>
+            <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+            <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <div class="actions">
+            <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="pill-btn" id="langToggle">GE / EN</button>
+            <a class="pill-btn primary" href="#pricing" data-i18n="nav.cta">Start free</a>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    </header>
 
-    <!-- NAVBAR -->
-    <nav class="navbar">
-        <div class="logo">SafeLink</div>
-
-        <button class="lang-btn" id="langToggle">EN</button>
-
-        <ul class="nav-links">
-            <li class="t-home">მთავარი</li>
-            <li class="t-features">ფუნქციები</li>
-            <li class="t-pricing">ფასები</li>
-            <li class="t-contact">კონტაქტი</li>
-        </ul>
-    </nav>
-
-    <!-- HERO -->
-    <section class="hero">
+    <section id="hero" class="hero">
         <div class="hero-text">
-            <h1 class="t-h-title">Work Safe. Get Paid Safe.</h1>
-            <p class="t-h-desc">
-                საქართველოს პირველი AI–ფრილანს პლატფორმა, რომელიც გიცავს თაღლითებისგან.
+            <div class="eyebrow" data-i18n="hero.eyebrow">Trusted by 10k+ safe projects</div>
+            <h1 data-i18n="hero.title">Work safe. Get paid safe.</h1>
+            <p class="subtitle" data-i18n="hero.desc">
+                The first Georgian-first freelance platform with AI fraud detection, escrow payments, and verified identities.
             </p>
-
-            <div class="hero-buttons">
-                <a class="btn primary t-start">დაიწყე</a>
-                <a class="btn secondary t-verify">ვერიფიკაცია</a>
+            <div class="hero-actions">
+                <a class="cta primary" href="#signup" data-i18n="hero.start">Launch your project</a>
+                <a class="cta ghost" href="#who" data-i18n="hero.verify">See who thrives here</a>
+            </div>
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">99%</span>
+                    <span class="stat-label" data-i18n="hero.stats.safe">Protected contracts</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label" data-i18n="hero.stats.support">Live trust support</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2x</span>
+                    <span class="stat-label" data-i18n="hero.stats.speed">Faster approvals</span>
+                </div>
             </div>
         </div>
-
-        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=80"
-             class="hero-img" alt="Freelance work">
+        <div class="hero-visual">
+            <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80" alt="Modern workspace" class="hero-img">
+            <div class="glass-card">
+                <p data-i18n="hero.card">AI flags risky messages before you reply.</p>
+                <div class="mini-avatars">
+                    <span>🌐</span><span>🛡️</span><span>💡</span><span>🤝</span>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <!-- FEATURES -->
-    <section class="features">
-        <h2 class="t-feat-title">Our Main Features</h2>
+    <section id="who" class="who">
+        <div class="section-header">
+            <p class="eyebrow" data-i18n="who.eyebrow">Who can use this site</p>
+            <h2 data-i18n="who.title">Built for every modern worker</h2>
+            <p class="subtitle" data-i18n="who.desc">SafeLink keeps freelancers, clients, and teams secure at every step.</p>
+        </div>
+        <div class="card-grid">
+            <article class="card">
+                <h3 data-i18n="who.freelancers.title">Freelancers</h3>
+                <p data-i18n="who.freelancers.desc">Pitch safely, lock payments in escrow, and focus on delivery.</p>
+            </article>
+            <article class="card">
+                <h3 data-i18n="who.startups.title">Startups & SMEs</h3>
+                <p data-i18n="who.startups.desc">Hire verified talent with automated NDAs and milestone releases.</p>
+            </article>
+            <article class="card">
+                <h3 data-i18n="who.agencies.title">Studios & Agencies</h3>
+                <p data-i18n="who.agencies.desc">Manage multiple clients, roles, and payouts from one dashboard.</p>
+            </article>
+            <article class="card">
+                <h3 data-i18n="who.students.title">Students & Creators</h3>
+                <p data-i18n="who.students.desc">Start a side-gig portfolio with guidance and scam-free messaging.</p>
+            </article>
+        </div>
+    </section>
 
+    <section id="features" class="features">
+        <div class="section-header">
+            <p class="eyebrow" data-i18n="features.eyebrow">Features</p>
+            <h2 data-i18n="features.title">Security and growth in one place</h2>
+            <p class="subtitle" data-i18n="features.desc">From AI trust tools to collaborative workrooms, SafeLink mirrors the best freelance experiences.</p>
+        </div>
         <div class="feature-grid">
-
             <div class="feature-card">
-                <img src="https://images.unsplash.com/photo-1556155092-8707de31f9c4?auto=format&fit=crop&w=600&q=80"
-                alt="">
-                <h3 class="t-ai">AI Scam Detector</h3>
-                <p class="t-ai-desc">Automatically identifies suspicious profiles and messages.</p>
+                <img src="https://images.unsplash.com/photo-1525186402429-b4ff38bedbec?auto=format&fit=crop&w=900&q=80" alt="AI dashboard">
+                <div>
+                    <h3 data-i18n="features.ai">AI Scam Shield</h3>
+                    <p data-i18n="features.ai_desc">Real-time detection for suspicious content, links, and profiles.</p>
+                </div>
             </div>
-
             <div class="feature-card">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
-                alt="">
-                <h3 class="t-id">ID Verification</h3>
-                <p class="t-id-desc">Only real users — ID + Face verification.</p>
+                <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=80" alt="ID verification">
+                <div>
+                    <h3 data-i18n="features.id">ID + Face Verification</h3>
+                    <p data-i18n="features.id_desc">Layered verification to keep scammers out of your inbox.</p>
+                </div>
             </div>
-
             <div class="feature-card">
-                <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=600&q=80"
-                alt="">
-                <h3 class="t-escrow">Secure Escrow</h3>
-                <p class="t-escrow-desc">Funds stay safe until job completion is confirmed.</p>
+                <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=900&q=80" alt="Escrow payment">
+                <div>
+                    <h3 data-i18n="features.escrow">Escrow & Milestones</h3>
+                    <p data-i18n="features.escrow_desc">Funds stay secure and release automatically when work is approved.</p>
+                </div>
             </div>
-
             <div class="feature-card">
-                <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80"
-                alt="">
-                <h3 class="t-chat">Encrypted Chat</h3>
-                <p class="t-chat-desc">All messages are encrypted — full privacy.</p>
+                <img src="https://images.unsplash.com/photo-1545239351-0460f7f11866?auto=format&fit=crop&w=900&q=80" alt="Encrypted chat">
+                <div>
+                    <h3 data-i18n="features.chat">Encrypted Chat</h3>
+                    <p data-i18n="features.chat_desc">Stay private with end-to-end encryption and file scanning.</p>
+                </div>
             </div>
-
+        </div>
+        <div class="pill-row">
+            <span class="pill" data-i18n="features.pill1">Smart contracts</span>
+            <span class="pill" data-i18n="features.pill2">1-click NDAs</span>
+            <span class="pill" data-i18n="features.pill3">Project templates</span>
+            <span class="pill" data-i18n="features.pill4">Built-in video room</span>
+            <span class="pill" data-i18n="features.pill5">Secure file vault</span>
         </div>
     </section>
 
-    <!-- PRICING -->
-    <section class="pricing">
-        <h2 class="t-price-title">Pricing</h2>
+    <section id="about" class="about">
+        <div class="about-card">
+            <div class="about-text">
+                <p class="eyebrow" data-i18n="about.eyebrow">About SafeLink</p>
+                <h2 data-i18n="about.title">Born in Georgia, built for global work</h2>
+                <p class="subtitle" data-i18n="about.desc">
+                    We combine local compliance, bilingual support, and world-class security so Georgian talent can work anywhere with confidence.
+                </p>
+                <div class="steps">
+                    <div class="step">
+                        <span class="step-num">1</span>
+                        <div>
+                            <h4 data-i18n="about.step1.title">Launch in minutes</h4>
+                            <p data-i18n="about.step1.desc">Create a profile, verify identity, and import your portfolio links.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">2</span>
+                        <div>
+                            <h4 data-i18n="about.step2.title">Match with confidence</h4>
+                            <p data-i18n="about.step2.desc">AI ranks clients by trust score and budget fit.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <span class="step-num">3</span>
+                        <div>
+                            <h4 data-i18n="about.step3.title">Deliver securely</h4>
+                            <p data-i18n="about.step3.desc">Track milestones, send invoices, and release escrow on approval.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-actions">
+                    <a class="pill-btn primary" href="#pricing" data-i18n="about.cta1">View plans</a>
+                    <a class="pill-btn ghost" href="#contact" data-i18n="about.cta2">Talk to us</a>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1545239351-0460f7f11866?auto=format&fit=crop&w=1200&q=80" alt="Collaboration" class="about-img">
+        </div>
+    </section>
 
+    <section id="pricing" class="pricing">
+        <div class="section-header">
+            <p class="eyebrow" data-i18n="pricing.eyebrow">Plans</p>
+            <h2 data-i18n="pricing.title">Choose your safety level</h2>
+            <p class="subtitle" data-i18n="pricing.desc">Transparent pricing for freelancers, teams, and businesses.</p>
+        </div>
         <div class="pricing-grid">
-
             <div class="price-card">
-                <h3 class="t-free">Free</h3>
-                <p class="price">0 ₾</p>
+                <div class="price-head">
+                    <h3 data-i18n="pricing.free.title">Starter</h3>
+                    <p class="price">0 ₾</p>
+                </div>
                 <ul>
-                    <li class="t-free1">Profile</li>
-                    <li class="t-free2">Secure Chat</li>
-                    <li class="t-free3">Browse Jobs</li>
+                    <li data-i18n="pricing.free.one">Profile & secure chat</li>
+                    <li data-i18n="pricing.free.two">2 active proposals</li>
+                    <li data-i18n="pricing.free.three">Basic scam alerts</li>
                 </ul>
+                <a class="pill-btn" href="#signup" data-i18n="pricing.cta">Get started</a>
             </div>
-
             <div class="price-card highlight">
-                <h3 class="t-pro">Pro</h3>
-                <p class="price">9.99 ₾</p>
+                <div class="price-head">
+                    <h3 data-i18n="pricing.pro.title">Pro</h3>
+                    <p class="price">9.99 ₾</p>
+                </div>
                 <ul>
-                    <li class="t-pro1">Scam Shield PRO</li>
-                    <li class="t-pro2">Priority Bids</li>
-                    <li class="t-pro3">Analytics</li>
+                    <li data-i18n="pricing.pro.one">Full scam shield + file scan</li>
+                    <li data-i18n="pricing.pro.two">Priority bids & boosts</li>
+                    <li data-i18n="pricing.pro.three">Unlimited proposals</li>
                 </ul>
+                <a class="pill-btn primary" href="#signup" data-i18n="pricing.cta">Get started</a>
             </div>
-
             <div class="price-card">
-                <h3 class="t-business">Business</h3>
-                <p class="price">49 ₾</p>
+                <div class="price-head">
+                    <h3 data-i18n="pricing.biz.title">Business</h3>
+                    <p class="price">49 ₾</p>
+                </div>
                 <ul>
-                    <li class="t-b1">Company Profile</li>
-                    <li class="t-b2">10+ Job Posts</li>
-                    <li class="t-b3">Verified Team</li>
+                    <li data-i18n="pricing.biz.one">Team seats & roles</li>
+                    <li data-i18n="pricing.biz.two">10+ job posts monthly</li>
+                    <li data-i18n="pricing.biz.three">Custom compliance & support</li>
                 </ul>
+                <a class="pill-btn" href="#contact" data-i18n="pricing.talk">Talk with sales</a>
             </div>
-
         </div>
     </section>
 
-    <footer>
-        © 2025 SafeLink — All Rights Reserved
+    <section class="gallery">
+        <div class="gallery-grid">
+            <div class="gallery-card large">
+                <h3 data-i18n="gallery.title">Launch a safe project today</h3>
+                <p data-i18n="gallery.desc">Screen talent, automate contracts, and release funds only when you approve.</p>
+                <a href="#contact" class="pill-btn primary" data-i18n="gallery.cta">Book a demo</a>
+            </div>
+            <div class="gallery-card img-card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="Team meeting">
+            </div>
+            <div class="gallery-card img-card">
+                <img src="https://images.unsplash.com/photo-1504384764586-bb4cdc1707b0?auto=format&fit=crop&w=900&q=80" alt="Remote work">
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="section-header">
+            <p class="eyebrow" data-i18n="testimonials.eyebrow">Social proof</p>
+            <h2 data-i18n="testimonials.title">Loved by modern teams</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p data-i18n="testimonials.one">“SafeLink killed chargeback fear. Our studio now signs clients 40% faster.”</p>
+                <div class="author">Tamar, Creative Studio</div>
+            </div>
+            <div class="testimonial-card">
+                <p data-i18n="testimonials.two">“The bilingual support and escrow made it easy to hire abroad.”</p>
+                <div class="author">Lasha, SaaS Founder</div>
+            </div>
+            <div class="testimonial-card">
+                <p data-i18n="testimonials.three">“Students launch portfolios with zero scam risk. Love it.”</p>
+                <div class="author">Nino, Community Lead</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+            <h2 data-i18n="contact.title">Let’s design your safe workflow</h2>
+            <p class="subtitle" data-i18n="contact.desc">Tell us what you need and we’ll match you with the right plan.</p>
+        </div>
+        <form class="contact-form" id="signup">
+            <div class="form-row">
+                <label for="name" data-i18n="contact.name">Name</label>
+                <input id="name" type="text" placeholder="Alex" required>
+            </div>
+            <div class="form-row">
+                <label for="email" data-i18n="contact.email">Email</label>
+                <input id="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+                <label for="role" data-i18n="contact.role">I am</label>
+                <select id="role">
+                    <option data-i18n="contact.role_opt1">Freelancer</option>
+                    <option data-i18n="contact.role_opt2">Client</option>
+                    <option data-i18n="contact.role_opt3">Agency</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label for="message" data-i18n="contact.msg">What do you need?</label>
+                <textarea id="message" rows="4" placeholder="Payment protection, onboarding, etc."></textarea>
+            </div>
+            <button type="submit" class="pill-btn primary" data-i18n="contact.submit">Send message</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <div class="logo">SafeLink</div>
+            <p data-i18n="footer.desc">AI-powered freelance platform with Georgian and English support.</p>
+        </div>
+        <div class="footer-links">
+            <a href="#hero" data-i18n="footer.home">Home</a>
+            <a href="#features" data-i18n="footer.features">Features</a>
+            <a href="#pricing" data-i18n="footer.pricing">Plans</a>
+            <a href="#contact" data-i18n="footer.contact">Contact</a>
+        </div>
+        <div class="footer-meta">
+            <span data-i18n="footer.rights">© 2025 SafeLink — All rights reserved.</span>
+            <div class="badges">
+                <span>🔒 ISO-ready</span>
+                <span>🌐 Geo/EN</span>
+                <span>⚡ 24/7</span>
+            </div>
+        </div>
     </footer>
 
-<script src="translate.js"></script>
-
+    <script src="translate.js"></script>
 </body>
 </html>
